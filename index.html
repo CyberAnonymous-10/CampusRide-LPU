@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusRide | LPU</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+
+    <nav>
+        <h2>🟠 CampusRide | LPU</h2>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#find">Find Ride</a>
+            <a href="#offer">Offer Ride</a>
+            <a href="#calculator">Calculator</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div>
+            <h1>Your Campus. <span>Your Ride.</span></h1>
+            <p>Share your journey with fellow LPU students.</p>
+            <p>Travel together and save money.</p>
+        </div>
+
+        <div class="hero-box">
+            <h2>🚗</h2>
+            <h3>CampusRide</h3>
+            <p>Student Travel Portal</p>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <!-- FIND RIDE -->
+        <section id="find">
+            <h2 class="heading">🔍 Find a Ride</h2>
+
+            <div class="card">
+                <div class="filters">
+
+                    <div>
+                        <label>Location</label>
+                        <select id="area">
+                            <option value="all">All Areas</option>
+                            <option>Phagwara</option>
+                            <option>Jalandhar</option>
+                            <option>Ludhiana</option>
+                            <option>Hoshiarpur</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Arrival Time</label>
+                        <select id="time">
+                            <option value="all">Any Time</option>
+                            <option value="8">Before 8 AM</option>
+                            <option value="9">Before 9 AM</option>
+                            <option value="10">Before 10 AM</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Vehicle Type</label>
+                        <select id="vehicle">
+                            <option value="all">All Vehicles</option>
+                            <option>Car</option>
+                            <option>Bike</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button onclick="searchRides()">Search Rides</button>
+            </div>
+
+            <div class="ride-list" id="rideList"></div>
+        </section>
+
+        <div class="bottom">
+
+            <!-- OFFER RIDE -->
+            <section id="offer">
+                <h2 class="heading">➕ Offer a Ride</h2>
+
+                <div class="card">
+                    <form id="rideForm">
+
+                        <label>Driver Name</label>
+                        <input type="text" id="name"
+                            placeholder="Enter your name" required>
+
+                        <label>Starting Location</label>
+                        <input type="text" id="location"
+                            placeholder="Enter location" required>
+
+                        <label>Route</label>
+                        <input type="text" id="route"
+                            placeholder="Phagwara to LPU" required>
+
+                        <label>Departure Time</label>
+                        <input type="time" id="departure" required>
+
+                        <label>Arrival Time</label>
+                        <input type="time" id="arrival" required>
+
+                        <label>Vehicle Type</label>
+                        <select id="type">
+                            <option>Car</option>
+                            <option>Bike</option>
+                        </select>
+
+                        <label>Available Seats</label>
+                        <select id="seats">
+                            <option value="1">1 Seat</option>
+                            <option value="2">2 Seats</option>
+                            <option value="3">3 Seats</option>
+                            <option value="4">4 Seats</option>
+                        </select>
+
+                        <button type="submit">Post Ride Offer</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- FUEL CALCULATOR -->
+            <section id="calculator">
+                <h2 class="heading">⛽ Fuel Cost Calculator</h2>
+
+                <div class="card">
+
+                    <label>Total Petrol Cost (₹)</label>
+                    <input type="number" id="petrol"
+                        placeholder="Example: 3000" min="0">
+
+                    <label>Number of People</label>
+                    <select id="people">
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                    </select>
+
+                    <button onclick="calculateCost()">Calculate</button>
+
+                    <div class="result" id="result">
+                        Each Person Pays: ₹0
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <footer>
+        <h3>CampusRide | LPU</h3>
+        <p><h3>contact me @ xxxx xxxx xx</h3></p><br>
+        <mail>xyz@gamil.com</mail>
+        <address>Address ::  Bh6 </address>
+    </footer>
+    <script src="script.js"></script>
+    </body>
+    </html>
